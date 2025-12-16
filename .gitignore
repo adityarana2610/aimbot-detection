@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+data/*
+!data/human_test.csv
+!data/aimbot_test.csv
+# Do not exclude requirement for folder existence if needed, but here we just ignore content.
+# Actually, let's keep the data folder structure but ignore large files.
+# Ignoring everything in data is safer, but we want to confirm the test files are committed if user wants them.
+# Given user request to hide "computer files", the large dataset is definitely out.
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
