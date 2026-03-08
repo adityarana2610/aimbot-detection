@@ -69,5 +69,4 @@ This will launch the dashboard in your browser. Upload `data/human_test.csv` or 
    python src/train.py
    ```
 
-## 📜 License
-MIT
+
